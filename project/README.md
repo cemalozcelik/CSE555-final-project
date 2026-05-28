@@ -1,6 +1,5 @@
 # CSE 555 – Statistical Data Analysis — Final Project
 
-**Author:** Cemal Özçelik — 244201001110
 **Dataset:** UCI Wine Recognition (178 samples, 13 numerical features, 3 cultivars)
 
 This repository contains the final project for the Statistical Data Analysis
@@ -13,7 +12,7 @@ read top to bottom without re-running anything.
 | File | Description |
 |------|-------------|
 | `analysis.ipynb` | The full analysis — all 8 items, with embedded plots and outputs |
-| `report.pdf` | The written report (academic format) |
+| `report.pdf` | The report |
 
 ## Dataset
 
@@ -48,6 +47,3 @@ pip install numpy pandas matplotlib scikit-learn scipy seaborn minisom
 jupyter notebook analysis.ipynb
 ```
 
-The notebook loads the dataset directly from `sklearn.datasets.load_wine`,
-so no manual download is needed. A fixed random seed (`42`) makes the
-results reproducible.
